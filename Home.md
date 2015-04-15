@@ -3,9 +3,11 @@ VPoints
 VPoints это программа для просмотра и редактирования партий в Точки.
 
 Скачать последнюю версию:
+
 http://code.google.com/p/vpoints/downloads/list
 
 Программа свободная и бесплатная. Исходный код:
+
 http://code.google.com/p/vpoints/source/browse
 
 АПДЕЙТ на 2015 год: 
