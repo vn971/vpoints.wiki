@@ -6,10 +6,6 @@ VPoints это программа для просмотра и редактир�
 
 http://code.google.com/p/vpoints/downloads/list
 
-Программа свободная и бесплатная. Исходный код:
-
-http://code.google.com/p/vpoints/source/browse
-
 АПДЕЙТ на 2015 год: 
 
 программа больше НЕ ПОДДЕРЖИВАЕТСЯ.
