@@ -18,7 +18,7 @@ http://code.google.com/p/vpoints/source/browse
 <br>
 ### О возможностях
 
-!(http://img-fotki.yandex.ru/get/5406/vn91.0/0_5852f_fe6c4117_L.jpg)
+![картинка](http://img-fotki.yandex.ru/get/5406/vn91.0/0_5852f_fe6c4117_L.jpg)
 
  * Программа умеет открывать игры pointsXT, vkontakte, игры формата SGF
 
