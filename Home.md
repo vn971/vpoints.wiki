@@ -6,7 +6,7 @@ VPoints это программа для просмотра и редактир�
 
 http://code.google.com/p/vpoints/downloads/list
 
-АПДЕЙТ на 2015 год: 
+АПДЕЙТ на 2015 год:
 
 программа больше НЕ ПОДДЕРЖИВАЕТСЯ.
 Она разрабатывалась на Delphi (говняная штука котороая ещё и денег стоит),
@@ -48,3 +48,11 @@ http://code.google.com/p/vpoints/downloads/list
  * составляя и выкладывая собственные разборы, задачи и т.п.
 
  * проспонсировав дальнейшие разработки в точках http://pointsgame.net/forum/viewtopic.php?f=22&t=65
+
+
+
+English
+--------
+Note on English. This project is about a game popular in the former USSR.
+It's written in Delphi, has GPL v3 license.
+It is deprecated (still in use by some people though).
